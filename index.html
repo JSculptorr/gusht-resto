@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Gusht-Resto - ресторан мяса, огня и теплых ужинов в Ташкенте."
+    />
+    <title>Gusht-Resto</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="desktop-nav nav-left" aria-label="Основная навигация">
+        <a href="#menu">Меню</a>
+        <a href="#about">О нас</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <a class="brand" href="#" aria-label="Gusht-Resto">
+        GUSHT
+      </a>
+
+      <nav class="desktop-nav nav-right" aria-label="Бронирование">
+        <a class="search-link" href="#menu" aria-label="Найти блюдо">
+          <span class="search-icon"></span>
+          <span>Поиск ...</span>
+        </a>
+        <a href="tel:+998901234567">Позвонить</a>
+        <a class="bag-link" href="#reservation" aria-label="Бронь">
+          <span class="bag-icon"></span>
+          <span class="bag-count" data-cart-count>0</span>
+        </a>
+      </nav>
+
+      <div class="mobile-actions">
+        <a class="bag-link mobile-bag-link" href="#reservation" aria-label="Корзина">
+          <span class="bag-icon"></span>
+          <span class="bag-count" data-cart-count>0</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" data-mobile-menu>
+      <div class="mobile-menu-inner">
+        <p class="mobile-menu-kicker">GUSHT RESTO</p>
+        <nav class="mobile-menu-links" aria-label="Мобильная навигация">
+          <a href="#menu">Меню</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#events">Банкеты</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#reservation">Бронь</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+        <a class="mobile-menu-cta" href="#reservation">Забронировать стол</a>
+        <div class="mobile-menu-contact">
+          <a href="tel:+992931113333">+992 93 111 33 33</a>
+          <span>Каждый день 11:00 - 00:00</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="social-rail" aria-label="Социальные сети">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="Instagram">ig</a>
+      <a href="#" aria-label="Telegram">p</a>
+    </aside>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-photo" aria-label="Атмосфера ресторана Gusht-Resto">
+          <video autoplay muted loop playsinline preload="metadata">
+            <source src="src/assets/hero.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="hero-copy">
+          <p>МЯСО НА ОГНЕ И ТЕПЛЫЕ ВЕЧЕРА</p>
+          <h1 id="hero-title">ВКУС, КАКИМ ЕГО ЗАДУМАЛ ОГОНЬ</h1>
+          <a href="#reservation">Забронировать</a>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="gallery-heading">
+          <p>GUSHT RESTO</p>
+          <h2 id="gallery-title">Атмосфера в деталях</h2>
+        </div>
+
+        <div class="focus-carousel" data-carousel>
+          <button class="carousel-arrow carousel-prev" type="button" data-carousel-prev aria-label="Предыдущее фото">
+            <span></span>
+          </button>
+
+          <div class="carousel-window">
+            <div class="carousel-track" data-carousel-track>
+              <figure class="carousel-slide is-active" data-title="Отдельные кабинки" data-text="Уютное пространство для вечера только в кругу вашей компании.">
+                <img src="src/assets/gallery/private-dining-1.jpg" alt="Отдельная кабинка с сервированным столом" loading="lazy" decoding="async" />
+              </figure>
+              <figure class="carousel-slide" data-title="Живой фонтан" data-text="Детали, вода и мягкий свет создают спокойное настроение с первых минут.">
+                <img src="src/assets/gallery/fountain.webp" alt="Фонтан в зале ресторана" loading="lazy" decoding="async" />
+              </figure>
+              <figure class="carousel-slide" data-title="Зеленая терраса" data-text="Свет, растения и теплые лампы для обеда днем и долгого ужина вечером.">
+                <img src="src/assets/gallery/terrace-evening.webp" alt="Зеленая терраса ресторана" loading="lazy" decoding="async" />
+              </figure>
+              <figure class="carousel-slide" data-title="Сад внутри зала" data-text="Много живой зелени, мягкие кресла и ощущение открытого летнего двора.">
+                <img src="src/assets/gallery/green-hall.webp" alt="Зеленый зал ресторана с растениями" loading="lazy" decoding="async" />
+              </figure>
+              <figure class="carousel-slide" data-title="Теплый ужин" data-text="Сервировка, свечи и приватная атмосфера для семейных встреч и праздников.">
+                <img src="src/assets/gallery/private-dining-2.jpg" alt="Сервированный стол в отдельной кабинке" loading="lazy" decoding="async" />
+              </figure>
+              <figure class="carousel-slide" data-title="Летний вечер" data-text="Терраса с зеленью, мягким светом и видом на городские закаты.">
+                <img src="src/assets/gallery/summer-terrace.jpg" alt="Летняя терраса ресторана Gusht" loading="lazy" decoding="async" />
+              </figure>
+            </div>
+          </div>
+
+          <button class="carousel-arrow carousel-next" type="button" data-carousel-next aria-label="Следующее фото">
+            <span></span>
+          </button>
+
+          <div class="carousel-caption" aria-live="polite">
+            <h3 data-carousel-title>Отдельные кабинки</h3>
+            <p data-carousel-text>Уютное пространство для вечера только в кругу вашей компании.</p>
+          </div>
+
+          <div class="carousel-dots" data-carousel-dots aria-label="Выбор фото"></div>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <nav class="menu-tabs" aria-label="Категории блюд">
+          <button class="is-active" type="button" data-category-tab="all">Все блюда</button>
+          <button type="button" data-category-tab="grill">Гриль</button>
+          <button type="button" data-category-tab="salads">Салаты</button>
+          <button type="button" data-category-tab="drinks">Напитки</button>
+          <button type="button" data-category-tab="desserts">Десерты</button>
+        </nav>
+
+        <div class="menu-heading">
+          <p>GUSHT MENU</p>
+          <h2 id="menu-title" data-menu-title>Все блюда</h2>
+        </div>
+
+        <div class="menu-products" data-menu-products></div>
+      </section>
+
+      <section class="event-section" id="events" aria-labelledby="events-title">
+        <div class="event-video">
+          <video autoplay muted loop playsinline preload="metadata">
+            <source src="src/assets/wedding.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="event-copy">
+          <p>БАНКЕТЫ И СВАДЬБЫ</p>
+          <h2 id="events-title">Ваш праздник в GUSHT</h2>
+          <p>
+            Принимаем свадьбы, семейные торжества и закрытые ужины до 80 гостей.
+            Поможем с рассадкой, меню и атмосферой, чтобы вечер прошел спокойно и красиво.
+          </p>
+          <a href="tel:+992931113333">Обсудить банкет</a>
+        </div>
+      </section>
+
+      <section class="reviews-section" id="reviews" aria-labelledby="reviews-title">
+        <div class="reviews-heading">
+          <p>ОТЗЫВЫ ГОСТЕЙ</p>
+          <h2 id="reviews-title">Нас выбирают для теплых вечеров</h2>
+        </div>
+
+        <div class="reviews-marquee" aria-label="Отзывы гостей">
+          <div class="reviews-track">
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+              <p>
+                Очень уютная атмосфера, внимательный персонал и вкусное мясо. Отдельная
+                кабинка идеально подошла для семейного ужина.
+              </p>
+              <h3>Мадина</h3>
+              <span>Семейный ужин</span>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+              <p>
+                Праздновали небольшой банкет. Все прошло спокойно, красиво и без суеты.
+                Особенно понравилась веранда и сервировка.
+              </p>
+              <h3>Фаррух</h3>
+              <span>Банкет</span>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+              <p>
+                Интерьер живой и очень фотогеничный. Много зелени, мягкий свет, приятная
+                музыка и блюда подали вовремя.
+              </p>
+              <h3>Сабина</h3>
+              <span>Вечер с друзьями</span>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+              <p>
+                Заказывали стол на день рождения. Помогли с меню, посадкой гостей и
+                сделали вечер действительно комфортным.
+              </p>
+              <h3>Алишер</h3>
+              <span>День рождения</span>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+              <p>
+                Очень понравился зал и отношение команды. Чувствуется, что каждая деталь
+                продумана для гостей.
+              </p>
+              <h3>Нигора</h3>
+              <span>Ужин на веранде</span>
+            </article>
+
+            <article class="review-card" aria-hidden="true">
+              <div class="review-stars">★★★★★</div>
+              <p>
+                Очень уютная атмосфера, внимательный персонал и вкусное мясо. Отдельная
+                кабинка идеально подошла для семейного ужина.
+              </p>
+              <h3>Мадина</h3>
+              <span>Семейный ужин</span>
+            </article>
+
+            <article class="review-card" aria-hidden="true">
+              <div class="review-stars">★★★★★</div>
+              <p>
+                Праздновали небольшой банкет. Все прошло спокойно, красиво и без суеты.
+                Особенно понравилась веранда и сервировка.
+              </p>
+              <h3>Фаррух</h3>
+              <span>Банкет</span>
+            </article>
+
+            <article class="review-card" aria-hidden="true">
+              <div class="review-stars">★★★★★</div>
+              <p>
+                Интерьер живой и очень фотогеничный. Много зелени, мягкий свет, приятная
+                музыка и блюда подали вовремя.
+              </p>
+              <h3>Сабина</h3>
+              <span>Вечер с друзьями</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-section" id="reservation" aria-labelledby="booking-title">
+        <div class="booking-copy">
+          <p>БРОНИРОВАНИЕ</p>
+          <h2 id="booking-title">Забронируйте стол</h2>
+          <p>
+            Оставьте контакты, и администратор GUSHT свяжется с вами, чтобы
+            подтвердить время, количество гостей и пожелания к посадке.
+          </p>
+        </div>
+
+        <form class="booking-form" data-booking-form>
+          <label>
+            Ваше имя
+            <input type="text" name="name" autocomplete="name" placeholder="Например, Азиз" required />
+          </label>
+
+          <label>
+            Телефон
+            <input type="tel" name="phone" autocomplete="tel" placeholder="+992 93 111 33 33" required />
+          </label>
+
+          <label>
+            Дата
+            <input type="date" name="date" required />
+          </label>
+
+          <label>
+            Время
+            <input type="time" name="time" required />
+          </label>
+
+          <label>
+            Гостей
+            <select name="guests" required>
+              <option value="2">2 гостя</option>
+              <option value="3">3 гостя</option>
+              <option value="4">4 гостя</option>
+              <option value="5">5 гостей</option>
+              <option value="6+">6+ гостей</option>
+              <option value="banquet">Банкет</option>
+            </select>
+          </label>
+
+          <button type="submit">Отправить заявку</button>
+          <p class="booking-note" data-booking-note aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-main">
+        <div class="footer-brand-block">
+          <a class="brand footer-brand" href="#" aria-label="Gusht-Resto">GUSHT</a>
+          <p>
+            Ресторан теплых встреч, живой зелени, мяса на огне и красивых семейных
+            вечеров.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h2>Навигация</h2>
+          <a href="#menu">Меню</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#events">Банкеты</a>
+          <a href="#reviews">Отзывы</a>
+        </div>
+
+        <div class="footer-column">
+          <h2>Контакты</h2>
+          <a href="tel:+992931113333">+992 93 111 33 33</a>
+          <a href="mailto:hello@gusht.tj">hello@gusht.tj</a>
+          <span>ул. Мира, Душанбе</span>
+        </div>
+
+        <div class="footer-column">
+          <h2>Время работы</h2>
+          <span>Каждый день</span>
+          <span>11:00 - 00:00</span>
+          <a class="footer-cta" href="#reservation">Забронировать стол</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 GUSHT RESTO</p>
+        <div class="footer-socials" aria-label="Социальные сети">
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Telegram">tg</a>
+          <a href="#" aria-label="Facebook">fb</a>
+        </div>
+      </div>
+    </footer>
+
+    <a class="chat-button" href="tel:+998901234567" aria-label="Позвонить">
+      <span></span>
+      <span></span>
+      <span></span>
+    </a>
+
+    <script src="src/main.js"></script>
+  </body>
+</html>
